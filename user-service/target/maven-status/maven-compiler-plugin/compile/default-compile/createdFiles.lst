@@ -1,0 +1,6 @@
+com\openbank\user\UserServiceApplication.class
+com\openbank\user\entity\User.class
+com\openbank\user\controller\UserController.class
+com\openbank\user\service\UserService.class
+com\openbank\user\repository\UserRepository.class
+com\openbank\user\entity\User$UserBuilder.class
